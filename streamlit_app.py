@@ -1,7 +1,7 @@
 
 # Import python packages
 import streamlit as st
-
+import pandas as pd
 import requests
 # Write directly to the app
 st.title(f":cup_with_straw: Customize Your Smoothie! :cup_with_straw:")
