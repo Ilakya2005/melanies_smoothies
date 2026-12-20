@@ -34,7 +34,7 @@ if ingredients_list:
     .filter(col("FRUIT_NAME") == fruit_chosen) \
     .select(col("SEARCH_ON")).collect()[0]["SEARCH_ON"]
 
-smoothiefroot_response = requests.get(
+        smoothiefroot_response = requests.get(
     "https://my.smoothiefroot.com/api/fruit/" + search_on
 )
 
